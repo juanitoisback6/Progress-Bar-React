@@ -1,0 +1,34 @@
+*{
+ background-color: black;
+  box-sizing: border-box;
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1{
+  text-align: center;
+}
+
+ div{
+
+  display:flex;
+  flex-direction: column;
+   
+  align-items: center;
+
+}
+
+ 
+
+button{
+border-radius: 10px;
+padding: 10px;
+width: 20vw;
+
+
+}
+
+button:hover{
+box-shadow: 8px 5px 50px 1px blue;
+transform: scale(1.1);
+}
